@@ -36,6 +36,20 @@
           "m": "Good morning",
           "g": "Morning"
         }
+      },
+      {
+        "t": "مساء الخير للجميع",
+        "r": "masa' al-khayr lil-jamee'",
+        "s": "mah-SAH-al KHAYR lil-jah-MEE",
+        "m": "Good evening, everyone",
+        "g": "Evening",
+        "p": {
+          "t": "مساء الخير",
+          "r": "masa' al-khayr",
+          "s": "mah-SAH-al KHAYR",
+          "m": "Good evening",
+          "g": "Evening"
+        }
       }
     ]
   },
@@ -75,6 +89,20 @@
           "m": "Hello (respectful)",
           "g": "Polite"
         }
+      },
+      {
+        "t": "大家晚上好",
+        "r": "dàjiā wǎnshang hǎo",
+        "s": "dah-jyah wahn-shahng how",
+        "m": "Good evening, everyone",
+        "g": "Evening",
+        "p": {
+          "t": "晚上好",
+          "r": "wǎnshang hǎo",
+          "s": "wahn-shahng how",
+          "m": "Good evening",
+          "g": "Evening"
+        }
       }
     ]
   },
@@ -113,6 +141,20 @@
           "s": "joe sun",
           "m": "Good morning",
           "g": "Morning"
+        }
+      },
+      {
+        "t": "大家晚上好",
+        "r": "daai6 gaa1 maan5 soeng6 hou2",
+        "s": "dye gah mahn seung how",
+        "m": "Good evening, everyone",
+        "g": "Evening",
+        "p": {
+          "t": "晚上好",
+          "r": "maan5 soeng6 hou2",
+          "s": "mahn seung how",
+          "m": "Good evening",
+          "g": "Evening"
         }
       }
     ]
@@ -167,6 +209,20 @@
         "s": "gahm-sah-hahm-nee-da",
         "m": "Thank you",
         "g": "Polite"
+      },
+      {
+        "t": "여러분, 좋은 저녁입니다",
+        "r": "yeoreobun, joeun jeonyeogimnida",
+        "s": "yuh-ruh-boon, joh-eun juh-nyuh-gim-nee-da",
+        "m": "Good evening, everyone",
+        "g": "Evening",
+        "p": {
+          "t": "좋은 저녁입니다",
+          "r": "joeun jeonyeogimnida",
+          "s": "joh-eun juh-nyuh-gim-nee-da",
+          "m": "Good evening",
+          "g": "Evening"
+        }
       }
     ]
   },
@@ -213,6 +269,20 @@
         "s": "nee-hohn-goh oh mah-nah-boh toh shteh ee-mahs",
         "m": "I'm trying to learn Japanese",
         "g": "Polite"
+      },
+      {
+        "t": "みなさん、こんばんは",
+        "r": "minasan, konbanwa",
+        "s": "mee-nah-sahn, kohn-bahn-wah",
+        "m": "Good evening, everyone",
+        "g": "Evening",
+        "p": {
+          "t": "こんばんは",
+          "r": "konbanwa",
+          "s": "kohn-bahn-wah",
+          "m": "Good evening",
+          "g": "Evening"
+        }
       }
     ]
   },
@@ -259,6 +329,20 @@
         "s": "vuh-nuk-kum, oong-uh-laich sun-thith-thuh-thil muh-gizh-chee",
         "m": "Hello, nice to meet you",
         "g": "Polite"
+      },
+      {
+        "t": "எல்லோருக்கும் மாலை வணக்கம்",
+        "r": "ellorukkum maalai vanakkam",
+        "s": "el-lo-rook-kum maa-lai vuh-nuk-kum",
+        "m": "Good evening, everyone",
+        "g": "Evening",
+        "p": {
+          "t": "மாலை வணக்கம்",
+          "r": "maalai vanakkam",
+          "s": "maa-lai vuh-nuk-kum",
+          "m": "Good evening",
+          "g": "Evening"
+        }
       }
     ]
   },
@@ -305,6 +389,20 @@
         "s": "nuh-mus-kar, aap-say mil-kar uch-chah lah-gah",
         "m": "Hello, nice to meet you",
         "g": "Polite"
+      },
+      {
+        "t": "सभी को शुभ संध्या",
+        "r": "sabhi ko shubh sandhya",
+        "s": "suh-bhee ko shoobh sun-dhyaa",
+        "m": "Good evening, everyone",
+        "g": "Evening",
+        "p": {
+          "t": "शुभ संध्या",
+          "r": "shubh sandhya",
+          "s": "shoobh sun-dhyaa",
+          "m": "Good evening",
+          "g": "Evening"
+        }
       }
     ]
   },
@@ -343,6 +441,20 @@
           "s": "suh-lah-mat pah-gee",
           "m": "Good morning",
           "g": "Morning"
+        }
+      },
+      {
+        "t": "Selamat petang, semua",
+        "r": "Selamat petang, semua",
+        "s": "suh-lah-mat puh-tahng, suh-moo-ah",
+        "m": "Good evening, everyone",
+        "g": "Evening",
+        "p": {
+          "t": "Selamat petang",
+          "r": "Selamat petang",
+          "s": "suh-lah-mat puh-tahng",
+          "m": "Good evening",
+          "g": "Evening"
         }
       }
     ]
@@ -383,6 +495,34 @@
           "m": "Good morning",
           "g": "Morning"
         }
+      },
+      {
+        "t": "സുഖമാണോ?",
+        "r": "sukhamaano?",
+        "s": "soo-kha-MAA-no",
+        "m": "Are you doing well?",
+        "g": "Small talk"
+      },
+      {
+        "t": "സുഖം",
+        "r": "sukham",
+        "s": "SOO-khum",
+        "m": "I'm well (reply)",
+        "g": "Small talk"
+      },
+      {
+        "t": "എല്ലാവർക്കും ശുഭ സായാഹ്നം",
+        "r": "ellavarkkum shubha saayaahnam",
+        "s": "el-lah-vark-kum shoo-bha saa-yaah-num",
+        "m": "Good evening, everyone",
+        "g": "Evening",
+        "p": {
+          "t": "ശുഭ സായാഹ്നം",
+          "r": "shubha saayaahnam",
+          "s": "shoo-bha saa-yaah-num",
+          "m": "Good evening",
+          "g": "Evening"
+        }
       }
     ]
   },
@@ -421,6 +561,20 @@
           "s": "GOO-ten MOR-gen",
           "m": "Good morning",
           "g": "Morning"
+        }
+      },
+      {
+        "t": "Guten Abend, zusammen",
+        "r": "Guten Abend, zusammen",
+        "s": "GOO-ten AH-bent, tsoo-ZAH-men",
+        "m": "Good evening, everyone",
+        "g": "Evening",
+        "p": {
+          "t": "Guten Abend",
+          "r": "Guten Abend",
+          "s": "GOO-ten AH-bent",
+          "m": "Good evening",
+          "g": "Evening"
         }
       }
     ]
@@ -461,6 +615,20 @@
           "m": "Hello, sir or madam",
           "g": "Polite, male speaker"
         }
+      },
+      {
+        "t": "สวัสดีตอนเย็นทุกคนครับ",
+        "r": "sawatdee ton yen thuk khon khrap",
+        "s": "sah-wat-dee tawn yen took kohn krap",
+        "m": "Good evening, everyone",
+        "g": "Evening, male speaker",
+        "p": {
+          "t": "สวัสดีตอนเย็นครับ",
+          "r": "sawatdee ton yen khrap",
+          "s": "sah-wat-dee tawn yen krap",
+          "m": "Good evening",
+          "g": "Evening, male speaker"
+        }
       }
     ]
   },
@@ -500,6 +668,20 @@
           "m": "Good morning",
           "g": "Morning"
         }
+      },
+      {
+        "t": "Buenas noches a todos",
+        "r": "Buenas noches a todos",
+        "s": "BWEH-nahs NOH-chehs ah TOH-dohs",
+        "m": "Good evening, everyone",
+        "g": "Evening",
+        "p": {
+          "t": "Buenas noches",
+          "r": "Buenas noches",
+          "s": "BWEH-nahs NOH-chehs",
+          "m": "Good evening",
+          "g": "Evening"
+        }
       }
     ]
   },
@@ -538,6 +720,20 @@
           "s": "sah-LOO",
           "m": "Hi",
           "g": "Casual"
+        }
+      },
+      {
+        "t": "Bonsoir à tous",
+        "r": "Bonsoir à tous",
+        "s": "bohn-SWAHR ah TOOSS",
+        "m": "Good evening, everyone",
+        "g": "Evening",
+        "p": {
+          "t": "Bonsoir",
+          "r": "Bonsoir",
+          "s": "bohn-SWAHR",
+          "m": "Good evening",
+          "g": "Evening"
         }
       }
     ]
@@ -579,6 +775,20 @@
           "m": "Good morning",
           "g": "Morning"
         }
+      },
+      {
+        "t": "ערב טוב לכולם",
+        "r": "erev tov lekulam",
+        "s": "EH-rev TOV le-khoo-LAHM",
+        "m": "Good evening, everyone",
+        "g": "Evening",
+        "p": {
+          "t": "ערב טוב",
+          "r": "erev tov",
+          "s": "EH-rev TOV",
+          "m": "Good evening",
+          "g": "Evening"
+        }
       }
     ]
   },
@@ -617,6 +827,20 @@
           "s": "no-mosh-kar",
           "m": "Hello",
           "g": "Most Hindus"
+        }
+      },
+      {
+        "t": "সবাইকে শুভ সন্ধ্যা",
+        "r": "shobaike shubho shondha",
+        "s": "sho-bye-kay shoo-bho SHON-dha",
+        "m": "Good evening, everyone",
+        "g": "Evening",
+        "p": {
+          "t": "শুভ সন্ধ্যা",
+          "r": "shubho shondha",
+          "s": "shoo-bho SHON-dha",
+          "m": "Good evening",
+          "g": "Evening"
         }
       }
     ]
@@ -657,6 +881,20 @@
           "m": "Good morning",
           "g": "Morning"
         }
+      },
+      {
+        "t": "Magandang gabi sa inyong lahat",
+        "r": "Magandang gabi sa inyong lahat",
+        "s": "mah-gahn-DAHNG gah-BEE sah ee-NYONG LAH-hat",
+        "m": "Good evening, everyone",
+        "g": "Evening",
+        "p": {
+          "t": "Magandang gabi",
+          "r": "Magandang gabi",
+          "s": "mah-gahn-DAHNG gah-BEE",
+          "m": "Good evening",
+          "g": "Evening"
+        }
       }
     ]
   },
@@ -695,6 +933,20 @@
           "s": "chow bahn",
           "m": "Hello, friend",
           "g": "Peers, casual"
+        }
+      },
+      {
+        "t": "Chào buổi tối mọi người",
+        "r": "Chào buổi tối mọi người",
+        "s": "chow boo-oy toy moy ngoo-ee",
+        "m": "Good evening, everyone",
+        "g": "Evening",
+        "p": {
+          "t": "Chào buổi tối",
+          "r": "Chào buổi tối",
+          "s": "chow boo-oy toy",
+          "m": "Good evening",
+          "g": "Evening"
         }
       }
     ]
@@ -735,6 +987,20 @@
           "m": "Greetings to you",
           "g": "Formal"
         }
+      },
+      {
+        "t": "Ahiahi mārie koutou",
+        "r": "Ahiahi mārie koutou",
+        "s": "AH-hee-AH-hee MAH-ree-eh KOH-toh",
+        "m": "Good evening, everyone",
+        "g": "Evening",
+        "p": {
+          "t": "Ahiahi mārie",
+          "r": "Ahiahi mārie",
+          "s": "AH-hee-AH-hee MAH-ree-eh",
+          "m": "Good evening",
+          "g": "Evening"
+        }
       }
     ]
   },
@@ -773,6 +1039,20 @@
           "s": "KHOO-yuh MOH-ruh",
           "m": "Good morning",
           "g": "Morning"
+        }
+      },
+      {
+        "t": "Goeienaand, almal",
+        "r": "Goeienaand, almal",
+        "s": "KHOO-yuh-nahnt, AHL-mahl",
+        "m": "Good evening, everyone",
+        "g": "Evening",
+        "p": {
+          "t": "Goeienaand",
+          "r": "Goeienaand",
+          "s": "KHOO-yuh-nahnt",
+          "m": "Good evening",
+          "g": "Evening"
         }
       }
     ]
@@ -813,6 +1093,13 @@
           "m": "Good morning",
           "g": "Morning"
         }
+      },
+      {
+        "t": "Manuia le afiafi",
+        "r": "Manuia le afiafi",
+        "s": "mah-noo-EE-ah leh ah-fee-AH-fee",
+        "m": "Good evening",
+        "g": "Evening"
       }
     ]
   },
@@ -851,6 +1138,20 @@
           "s": "KHOO-duh-MOR-khuh",
           "m": "Good morning",
           "g": "Morning"
+        }
+      },
+      {
+        "t": "Goedenavond allemaal",
+        "r": "Goedenavond allemaal",
+        "s": "KHOO-duhn-AH-vont AH-luh-mahl",
+        "m": "Good evening, everyone",
+        "g": "Evening",
+        "p": {
+          "t": "Goedenavond",
+          "r": "Goedenavond",
+          "s": "KHOO-duhn-AH-vont",
+          "m": "Good evening",
+          "g": "Evening"
         }
       }
     ]
@@ -891,6 +1192,20 @@
           "m": "Good morning",
           "g": "Morning"
         }
+      },
+      {
+        "t": "Boa noite a todos",
+        "r": "Boa noite a todos",
+        "s": "BOH-ah NOY-tuh ah TOH-doosh",
+        "m": "Good evening, everyone",
+        "g": "Evening",
+        "p": {
+          "t": "Boa noite",
+          "r": "Boa noite",
+          "s": "BOH-ah NOY-tuh",
+          "m": "Good evening",
+          "g": "Evening"
+        }
       }
     ]
   },
@@ -930,6 +1245,20 @@
           "m": "Good morning",
           "g": "Morning"
         }
+      },
+      {
+        "t": "Buonasera a tutti",
+        "r": "Buonasera a tutti",
+        "s": "bwoh-nah-SEH-rah ah TOO-tee",
+        "m": "Good evening, everyone",
+        "g": "Evening",
+        "p": {
+          "t": "Buonasera",
+          "r": "Buonasera",
+          "s": "bwoh-nah-SEH-rah",
+          "m": "Good evening",
+          "g": "Evening"
+        }
       }
     ]
   },
@@ -968,6 +1297,20 @@
           "s": "DOH-bruh-yeh OO-truh",
           "m": "Good morning",
           "g": "Morning"
+        }
+      },
+      {
+        "t": "Добрый вечер всем",
+        "r": "Dobryy vecher vsem",
+        "s": "DOH-bree VYEH-cher fsyem",
+        "m": "Good evening, everyone",
+        "g": "Evening",
+        "p": {
+          "t": "Добрый вечер",
+          "r": "Dobryy vecher",
+          "s": "DOH-bree VYEH-cher",
+          "m": "Good evening",
+          "g": "Evening"
         }
       }
     ]
@@ -1009,6 +1352,20 @@
           "m": "Good morning",
           "g": "Morning"
         }
+      },
+      {
+        "t": "عصر همه بخیر",
+        "r": "asr-e hame bekheyr",
+        "s": "asr-eh hah-meh beh-KHAYR",
+        "m": "Good evening, everyone",
+        "g": "Evening",
+        "p": {
+          "t": "عصر بخیر",
+          "r": "asr bekheyr",
+          "s": "asr beh-KHAYR",
+          "m": "Good evening",
+          "g": "Evening"
+        }
       }
     ]
   },
@@ -1041,6 +1398,20 @@
         "s": "nuh-mus-kar, toom-HAH-lah bheh-toon AH-nund JHAH-lah",
         "m": "Hello, pleased to meet you",
         "g": "Polite"
+      },
+      {
+        "t": "सर्वांना शुभ संध्याकाळ",
+        "r": "sarvanna shubh sandhyakal",
+        "s": "sur-vahn-NAH shoobh sun-dhyaa-kaal",
+        "m": "Good evening, everyone",
+        "g": "Evening",
+        "p": {
+          "t": "शुभ संध्याकाळ",
+          "r": "shubh sandhyakal",
+          "s": "shoobh sun-dhyaa-kaal",
+          "m": "Good evening",
+          "g": "Evening"
+        }
       }
     ]
   },
@@ -1059,6 +1430,66 @@
         "s": "nin-teh nong law kay-sin",
         "m": "Nice to meet you (so happy to know you)",
         "g": "Friendly"
+      },
+      {
+        "t": "大家夜里好",
+        "r": "",
+        "s": "da-ga ya-lee haw",
+        "m": "Good evening, everyone",
+        "g": "Evening",
+        "p": {
+          "t": "夜里好",
+          "r": "",
+          "s": "ya-lee haw",
+          "m": "Good evening",
+          "g": "Evening"
+        }
+      }
+    ]
+  },
+  {
+    "id": "punjabi",
+    "name": "Punjabi",
+    "own": "ਪੰਜਾਬੀ",
+    "where": "Punjab (India and Pakistan), Canada, United Kingdom",
+    "lang": "pa-IN",
+    "tts": "pa",
+    "tip": "This is the Gurmukhi script used in India. In Pakistan Punjabi is written in Shahmukhi, and assalamu alaikum is the usual greeting. Sat sri akal is the Sikh greeting. Punjabi is tonal, so copy the rise and fall in the recording.",
+    "items": [
+      {
+        "t": "ਸਾਰਿਆਂ ਨੂੰ ਸਤ ਸ੍ਰੀ ਅਕਾਲ",
+        "r": "sariaan nu sat sri akal",
+        "s": "SAH-ree-aan noo sut sree uh-KAAL",
+        "m": "Hello, everyone",
+        "g": "Sikh audience",
+        "p": {
+          "t": "ਸਤ ਸ੍ਰੀ ਅਕਾਲ",
+          "r": "sat sri akal",
+          "s": "sut sree uh-KAAL",
+          "m": "Hello",
+          "g": "Sikh audience"
+        }
+      },
+      {
+        "t": "ਤੁਹਾਨੂੰ ਮਿਲ ਕੇ ਖੁਸ਼ੀ ਹੋਈ",
+        "r": "tuhanu mil ke khushi hoi",
+        "s": "too-HAA-noo mil kay KHOO-shee HOH-ee",
+        "m": "Pleased to meet you",
+        "g": "Polite"
+      },
+      {
+        "t": "ਸਾਰਿਆਂ ਨੂੰ ਸ਼ੁਭ ਸ਼ਾਮ",
+        "r": "sariaan nu shubh shaam",
+        "s": "SAH-ree-aan noo shoobh shaam",
+        "m": "Good evening, everyone",
+        "g": "Evening",
+        "p": {
+          "t": "ਸ਼ੁਭ ਸ਼ਾਮ",
+          "r": "shubh shaam",
+          "s": "shoobh shaam",
+          "m": "Good evening",
+          "g": "Evening"
+        }
       }
     ]
   }
